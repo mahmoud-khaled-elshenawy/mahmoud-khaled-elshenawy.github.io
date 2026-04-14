@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Personal Course Organizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="site-header">
+        <a href="index.html" class="logo"><img src="image/FCAI.jpg" alt="FCAI" style="height:40px;"> Course Organizer</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="my-courses.html">My Courses</a>
+            <a href="add-course.html">Add Course</a>
+            <a href="contact.html" data-status="active">Contact Us</a>
+        </nav>
+    </header>
+
+    <main style="flex:1;">
+
+        <div class="page-container">
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Have a question or suggestion? We'd love to hear from you.</p>
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <div class="icon">📧</div>
+                    <h3>Email</h3>
+                    <p>support@courseorganizer.com</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>call:01234567892</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Giza, Egypt</p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="icon">🕐</div>
+                    <h3>Working Hours</h3>
+                    <p>Sun - Thu, 24 hours</p>
+                </div>
+            </div>
+            <div class="form-card">
+                <h2 style="font-family:'Georgia',serif;font-size:1.4rem;margin-bottom:1.5rem;">Send a Message</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Made By \ Eng.Mahmoud Elshenawy</p>
+        <p>© 2026 Personal Course Organizer. All rights reserved.</p>
+    </footer>
+
+    </div>
+</body>
+</html>

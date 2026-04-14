@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course — Personal Course Organizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo"><img src="image/FCAI.jpg" alt="Helwan University" style="height:40px;"> Course Organizer</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="my-courses.html">My Courses</a>
+            <a href="add-course.html" data-status="active">Add Course</a>
+            <a href="contact.html">Contact Us</a>
+
+            
+        </nav>
+    </header>
+
+    <main style="flex:1;">
+
+        <div class="page-container">
+            <h1 class="page-title">Add New Course</h1>
+            <p class="page-subtitle">Fill in the details below to add a course to your organizer.</p>
+            <div class="form-card">
+                <form>
+                    <div class="form-group">
+                        <label for="title">Course Title</label>
+                        <input type="text" id="title" placeholder="course name">
+                    </div>
+                    <div class="form-group">
+                        <label for="instructor">Instructor Name</label>
+                        <input type="text" id="instructor" placeholder="Instructor name">
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category">
+                            <option value="">Select a category</option>
+                            <option value="PL1">Programming Language 1</option>
+                            <option value="IT">Fundamental of Internet Technology</option>
+                            <option value="IS">Fundamental of Information Systems</option>
+                            <option value="Stat2">Probability and Statistics 2</option>
+                            <option value="Electro">Electronics</option>
+                            <option value="Math2">Mathematics 2</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="upcoming">Upcoming</option>
+                            <option value="active">Active</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" placeholder="Add any notes about this course..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Add Course</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Personal Course Organizer. All rights reserved.</p>
+    </footer>
+
+    </div>
+</body>
+</html>

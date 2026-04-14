@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses — Personal Course Organizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div style="display:flex;flex-direction:column;min-height:100vh;">
+
+    <header class="site-header">
+        <a href="index.html" class="logo"><img src="image/FCAI.jpg" alt="Faculty of Computer Science" style="height:40px;"> Course Organizer</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="my-courses.html" data-status="active">My Courses</a>
+            <a href="add-course.html">Add Course</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main style="flex:1;">
+
+        <div class="page-container">
+            <h1 class="page-title">My Courses</h1>
+            <p class="page-subtitle">Track your enrolled courses and monitor your progress.</p>
+            <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(59.64% 0.20437 256.869)">💻</div>
+                <div class="course-card-body">
+                    <span class="course-status status-active">Active</span>
+                    <h3>Introduction to Cmputer Science</h3>
+                    <p class="instructor">👤Dr. Amr Ghoneim</p>
+                    <div class="progress-bar"><div class="fill" style="width:75%"></div></div>
+                    <p class="progress-text">75% completed</p>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(52.878% 0.179 142.53)">🧮</div>
+                <div class="course-card-body">
+                    <span class="course-status status-completed">Completed</span>
+                    <h3>Fundamental of Internet Technology</h3>
+                    <p class="instructor">👤Dr.Mahmoud Elkholy</p>
+                    <div class="progress-bar"><div class="fill" style="width:100%"></div></div>
+                    <p class="progress-text">100% completed</p>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(0.85 0.12 55)">🎨</div>
+                <div class="course-card-body">
+                    <span class="course-status status-active">Active</span>
+                    <h3>Fundamental of Information Systems </h3>
+                    <p class="instructor">👤 Dr.Manal Abdelkader</p>
+                    <div class="progress-bar"><div class="fill" style="width:40%"></div></div>
+                    <p class="progress-text">40% completed</p>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(0.88 0.08 280)">🗄️</div>
+                <div class="course-card-body">
+                    <span class="course-status status-upcoming">Upcoming</span>
+                    <h3>Probability and Statistics</h3>
+                    <p class="instructor">👤Dr. Eman Farag</p>
+                    <div class="progress-bar"><div class="fill" style="width:25%"></div></div>
+                    <p class="progress-text">25% completed</p>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(0.85 0.1 330)">🤖</div>
+                <div class="course-card-body">
+                    <span class="course-status status-active">Active</span>
+                    <h3>Electronics</h3>
+                    <p class="instructor">👤Dr. Azza</p>
+                    <div class="progress-bar"><div class="fill" style="width:60%"></div></div>
+                    <p class="progress-text">60% completed</p>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-card-banner" style="background-color:oklch(0.85 0.1 165)">📱</div>
+                <div class="course-card-body">
+                    <span class="course-status status-completed">Completed</span>
+                    <h3>Mathematics 2</h3>
+                    <p class="instructor">👤Dr. Mohammed Abdelaziz</p>
+                    <div class="progress-bar"><div class="fill" style="width:100%"></div></div>
+                    <p class="progress-text">100% completed</p>
+                </div>
+            </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Personal Course Organizer. All rights reserved.</p>
+    </footer>
+
+    </div>
+</body>
+</html>
